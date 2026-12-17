@@ -16,6 +16,7 @@ The objective was to build an interactive dashboard that helps users understand 
 ## Dashboard Preview
 
 ![Power BI Dashboard](dashboard.png.png)
+[Download the Power BI Report (.pbix)](./Product Sales Analysis-2026.pbix)
 
 ## Business Questions
 
