@@ -15,7 +15,7 @@ The objective was to build an interactive dashboard that helps users understand 
 
 ## Dashboard Preview
 
-![Power BI Dashboard](dashboard.png)
+![Power BI Dashboard](dashboard.png.png)
 
 ## Business Questions
 
@@ -58,7 +58,7 @@ Rice contributed approximately 34.62% of total revenue, making it the leading pr
 - Revenue contribution analysis.
 
 ## Data Model
-![Power BI Data Model](data-model.png)
+![Power BI Data Model](data-model.png.png)
 The project uses three tables:
 
 - **Products:** Product information and ProductID.
