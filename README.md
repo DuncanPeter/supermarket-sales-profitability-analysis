@@ -58,7 +58,7 @@ Rice contributed approximately 34.62% of total revenue, making it the leading pr
 - Revenue contribution analysis.
 
 ## Data Model
-
+![Power BI Data Model](data-model.png)
 The project uses three tables:
 
 - **Products:** Product information and ProductID.
